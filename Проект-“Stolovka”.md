@@ -63,7 +63,7 @@
 * [github](https://github.com/zuevmaxim/Stolovka)
 * [Pivotal tracker](https://www.pivotaltracker.com/n/projects/2400425)
 * [Расходы и показатели](https://docs.google.com/document/d/1tR8F1_u9T8BYTz6rhUci5_DmgzkchI5JufPc_WT8T-w/edit)
-* [Change requests](https://docs.google.com/document/d/1f3Sz2yLZ06oq_5RQDKyC1wF3QApaK0G0LXjWdntSmTg/edit)
+* [Change requests](https://drive.google.com/file/d/1nK6cm570gKaVjJO5uf6drtV8Zgtjh-PX/view)
 * [Gantter](https://drive.google.com/file/d/1nK6cm570gKaVjJO5uf6drtV8Zgtjh-PX/view)
 
 
