@@ -62,6 +62,7 @@
 ## 6. Основные информационные ресурсы:
 * [github](https://github.com/zuevmaxim/Stolovka)
 * [Pivotal tracker](https://www.pivotaltracker.com/n/projects/2400425)
+* [Расходы и показатели](https://docs.google.com/document/d/1tR8F1_u9T8BYTz6rhUci5_DmgzkchI5JufPc_WT8T-w/edit)
 
 
 
