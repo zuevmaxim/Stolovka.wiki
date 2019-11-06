@@ -59,6 +59,16 @@
 |[QR-валидаторы](https://office-r.ru/catalog/skanery_shtrikh_koda/mercury/32389.html?utm_source=market.yandex.ru&utm_term=32389&_openstat=bWFya2V0LnlhbmRleC5ydTvQodGC0LDRhtC40L7QvdCw0YDQvdGL0Lkg0L_RgNC-0LLQvtC00L3QvtC5INGB0LrQsNC90LXRgCBRUi3QutC-0LTQvtCyIE1lcnRlY2ggUGF5Qm94IDE5MDtvaW1hck9zWWRHUUlsOURtSlNCVFFBOw&ymclid=15705610712979733468700004)|3177|3|
 |Итого:|80 310||
 
+На момент 25.10.2019 :
+* Budgeted cost of work performed (BCWP) = 400 000
+* Actual cost of work performed (ACWP) = 400 000
+* Cost variance (CV) =  BCWP − ACWP = 0
+* Cost variance percent (CV%) = CV / BCWP = 0
+* Cost performance index (CPI) = BCWP / ACWP = 1
+* Budget at completion (BAC) = 680 310
+* Estimate budget at completion (EAC) = BAC / CPI = 680 310
+
+
 ## 6. Основные информационные ресурсы:
 * [github](https://github.com/zuevmaxim/Stolovka)
 * [Pivotal tracker](https://www.pivotaltracker.com/n/projects/2400425)
