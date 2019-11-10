@@ -65,7 +65,7 @@
 * [Расходы и показатели](https://docs.google.com/document/d/1tR8F1_u9T8BYTz6rhUci5_DmgzkchI5JufPc_WT8T-w/edit)
 * [Change requests](https://docs.google.com/document/d/1f3Sz2yLZ06oq_5RQDKyC1wF3QApaK0G0LXjWdntSmTg/edit?usp=sharing)
 * [Gantter](https://drive.google.com/file/d/1nK6cm570gKaVjJO5uf6drtV8Zgtjh-PX/view)
-* [Техническое задание(https://docs.google.com/document/d/1w9FMrnQk17z0UNRvuD1sVlUeq_y6idVZpgh0gQwnKnw/edit)
+* [Техническое задание](https://docs.google.com/document/d/1w9FMrnQk17z0UNRvuD1sVlUeq_y6idVZpgh0gQwnKnw/edit)
 
 
 
